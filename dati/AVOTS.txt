@@ -1,0 +1,7 @@
+Nosaukums: CS:GO HLTV (profesionālo Counter-Strike: Global Offensive spēļu dati)
+Kaggle publicētājs: viniciusromanosilva
+Saite: https://www.kaggle.com/datasets/viniciusromanosilva/csgo-hltv
+Lejupielādētais fails: cs_hltv_data.csv (extracted no zip)
+Lejupielādes datums: 24/11/2026
+Licence: licence ir, bet nezinu ko rakstīt :/ (Database: Open Database, Contents:Database Contents?)
+Oriģinālais datu avots: HLTV.org (spēļu lapas, uz kurām norāda kolonna "url")
